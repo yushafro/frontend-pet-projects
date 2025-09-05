@@ -1,0 +1,42 @@
+{
+  "name": "project",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "author": "",
+  "license": "",
+  "scripts": {
+    "preinstall": "bunx only-allow bun",
+    "steiger": "bunx steiger ./src --watch",
+    "check": "vue-tsc && biome check && bun test && bunx steiger ./src",
+    "test": "vitest",
+    "dev": "bunx --bun vite --host",
+    "preview": "bunx --bun vite preview --host",
+    "build": "bun check && bunx --bun vite build"
+  },
+  "dependencies": {
+    "@vueuse/core": "^12.7.0",
+    "axios": "^1.8.1",
+    "valibot": "^1.0.0-rc.3",
+    "vue": "^3.5.13"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "1.9.4",
+    "@types/bun": "^1.2.4",
+    "@vitejs/plugin-vue": "^5.2.1",
+    "@vue/test-utils": "^2.4.6",
+    "lightningcss": "^1.29.1",
+    "only-allow": "^1.2.1",
+    "sharp": "^0.33.5",
+    "steiger": "^0.5.5",
+    "svgo": "^3.3.2",
+    "typescript": "^5.8.2",
+    "vite": "^6.2.0",
+    "vite-plugin-checker": "^0.9.0",
+    "vite-plugin-html": "^3.2.2",
+    "vite-plugin-image-optimizer": "^1.1.8",
+    "vite-plugin-vue-devtools": "^7.7.2",
+    "vitest": "^3.0.7",
+    "vue-tsc": "^2.2.8"
+  }
+}

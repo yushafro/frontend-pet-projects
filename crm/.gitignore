@@ -1,0 +1,8 @@
+# dependencies
+node_modules/
+
+# packages
+bun.lock
+
+# other
+specs.pdf
